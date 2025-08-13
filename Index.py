@@ -11,6 +11,7 @@ Características principales:
 - Validación de entrada de datos.
 - Manejo de errores para prevenir fallos en la base de datos y la interfaz.
 - Diseño portable: la base de datos se crea en la misma carpeta del script.
+- Elaboración por Francisco Javier Pérez, 2025
 """
 
 from tkinter import Tk, Frame, Button, Label, Entry, messagebox, Toplevel, StringVar
